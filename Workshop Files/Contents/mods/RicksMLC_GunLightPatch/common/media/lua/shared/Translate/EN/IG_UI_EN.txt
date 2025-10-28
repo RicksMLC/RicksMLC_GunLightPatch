@@ -1,0 +1,6 @@
+-- Rick's MLC GunLightPatch
+-- Encoding: UTF-8
+
+IGUI_EN {
+	IGUI_RicksMLC_GunLightPatch = "Template!",
+},
