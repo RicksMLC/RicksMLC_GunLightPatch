@@ -1,6 +1,6 @@
 name=Rick's MLC GunLightPatch
 poster=poster.png
 id=RicksMLC_GunLightPatch
-description= Patched the GunLight handling with recipes that insert/remove batteries so it still works. <LINE>
+description= Patch for the inserting and removing of batteries from the vanilla GunLight. <LINE>
 
 url=

@@ -1,6 +1,0 @@
--- Rick's MLC GunLightPatch
--- Encoding Chinese Simplified - UTF-8
-
-IGUI_CN {
-	IGUI_RicksMLC_GunLightPatch = "哎呀！我的头！",
-},

@@ -1,0 +1,7 @@
+-- Rick's MLC GunLightPatch
+-- Encoding: ANSI
+
+RecipesPT = {
+    RicksMLCGunLightPatchRemoveBattery = "Remover Bateria (corrigido)",
+    RicksMLCGunLightPatchInsertBattery = "Inserir Bateria (corrigido)",
+}

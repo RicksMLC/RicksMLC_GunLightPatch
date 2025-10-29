@@ -1,6 +1,0 @@
--- Rick's MLC GunLightPatch
--- Encoding: ANSI
-
-IGUI_ES {
-	IGUI_RicksMLC_GunLightPatch = "�Ow! �Mi cabeza!",
-},

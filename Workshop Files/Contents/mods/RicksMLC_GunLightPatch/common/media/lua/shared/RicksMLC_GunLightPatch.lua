@@ -3,7 +3,6 @@
 
 RicksMLC_GunLightPatch = {}
 
---         OnTest = RicksMLC_GunLightPatch.GunLightBattery_OnTest,
 function RicksMLC_GunLightPatch.GunLightBattery_OnTest(item)
     if item:getFullType() == "Base.GunLight" or item:getFullType() == "Base.Battery" then
         return true
