@@ -62,33 +62,3 @@ function RicksMLC_GunLightPatch.GunLightBatteryInsert_OnCreate(_craftProcessor, 
         gunlight:setCurrentUsesFloat(battery:getCurrentUsesFloat());
     end
 end
-
--------------------------------------------------------
--- Patch vanilla Insert/Remove Battery recipes to not operate on a GunLight
-function RicksMLC_GunLightPatch.Vanilla_OnTest(item)
-    if item:getFullType() ~= "Base.GunLight" then
-        return true
-    end
-    return false
-end
-
-Events.OnKeyPressed.Add(function(key)
-    if key == Keyboard.KEY_F10 then
-        RicksMLC_GunLightPatch.PatchOutVanillaRecipes()
-    end
-end)
-
-function RicksMLC_GunLightPatch.PatchOutVanillaRecipes()
-    DebugLog.log(DebugType.Mod, "RicksMLC_GunLightPatch.PatchOutVanillaRecipes() Patching vanilla battery recipes")
-    local recipes = CraftRecipeManager.getRecipesForTag("InHandCraft")
-    for i=0,recipes:size()-1 do
-        local recipe = recipes:get(i)
-        if recipe:getName() == "RemoveBattery" or recipe:getName() == "InsertBattery" then
-            DebugLog.log(DebugType.Mod, "RicksMLC: Patching vanilla battery recipe: "..recipe:getName())
-            -- FIXME: THIS IS A MYSTERY: How to set the OnTest function properly?
-            -- recipe:setOnTest(RicksMLC_GunLightPatch.Vanilla_OnTest)
-        end
-    end
-end
-
-Events.OnGameStart.Add(RicksMLC_GunLightPatch.PatchOutVanillaRecipes)
